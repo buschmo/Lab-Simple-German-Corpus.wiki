@@ -1,4 +1,3 @@
-# Resources
 ## Mono
 - Leichte Sprache:
     - https://www.nachrichtenleicht.de/
