@@ -1,2 +1,3 @@
 Welcome to the Simple-German-Corpus wiki!
-It is used to gather general information.
+
+Here we gather general information.
