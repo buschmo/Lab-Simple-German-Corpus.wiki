@@ -8,6 +8,7 @@
     - https://www.institut-fuer-menschenrechte.de/leichte-sprache
     - https://www.deutsche-rentenversicherung.de/DRV/LS/Home/leichtesprache_node.html
     - https://taz.de/Leichte-Sprache/
+    - https://www.blutspenden.de/leichte-sprache/
 
 - Einfach Sprache
     - https://www.sr.de/sr/home/nachrichten/nachrichten_einfach/index.html
