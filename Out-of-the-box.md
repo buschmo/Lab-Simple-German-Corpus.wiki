@@ -2,8 +2,9 @@ Since the amount of webpages offering simple german is limited, further potentia
 
 ## Ideas
 - Translate existing english corpora
-- Use existing transforming tools for english simplification and translate the results
-
+- Use existing transforming tools for english simplification and translate the results. This can be used both ways:
+  - translation from german to english, simplifying, translate back to german
+  - using english texts, simplifying, translate to german
 
 ## Potential Sources
 - German learning platforms. Here we might be able to match course content from different speaking levels, i.e. A1 with C1.
