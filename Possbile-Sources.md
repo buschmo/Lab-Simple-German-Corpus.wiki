@@ -1,5 +1,9 @@
-Since the amount of webpages offering simple german is limited, further potential resources have to be evaluated.
+Since the amount of webpages offering simple german for crawling is limited, further potential resources have to be evaluated.
 
+# Contacting for dataset
+- [Rios et al](https://www.zora.uzh.ch/id/eprint/209007/) uses a dataset from [capito](https://www.capito.eu/) but does not offer any insight how it was obtained
+
+# Out of the box thinking
 ## Ideas
 - Translate existing english corpora
 - Use existing transforming tools for english simplification and translate the results. This can be used both ways:
