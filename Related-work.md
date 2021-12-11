@@ -1,4 +1,4 @@
-[Rios et al (2021): A New Dataset and Efficient Baselines for Document-level Text Simplification in German](https://www.zora.uzh.ch/id/eprint/209007/)
+[Rios et al (2021) - A New Dataset and Efficient Baselines for Document-level Text Simplification in German](https://www.zora.uzh.ch/id/eprint/209007/)
 - Presents three datasets
   - self-collected from 20min.ch
   - Austrian Press Agency corpus by Säuberli et al. (2020)
@@ -9,12 +9,18 @@
   - SARI
   - _"Lastly, automatic evaluation with metrics such as rougeL, BLEU, and SARI do not provide sufficient insights. To get more accurate feedback and better understand issues specific to simplification, we plan to conduct an evaluation with professional translators."_
 
-[Battisti et al. (2020): A Corpus for Automatic Readability Assessment and Text Simplification of German](https://aclanthology.org/2020.lrec-1.404.pdf)
+[Battisti et al. (2020) - A Corpus for Automatic Readability Assessment and Text Simplification of German](https://aclanthology.org/2020.lrec-1.404.pdf)
 - Extends Klaper et al (2013) dataset
 
-[Säuberli et al (2020): Benchmarking Data-driven Automatic Text Simplification for German](https://aclanthology.org/2020.readi-1.7.pdf)
+[Säuberli et al (2020) - Benchmarking Data-driven Automatic Text Simplification for German](https://aclanthology.org/2020.readi-1.7.pdf)
 - Content tbd
 
+[Klaper et al (2013) - Building a GermanSimple German Parallel Corpus for Automatic Text Simplification](https://aclanthology.org/W13-2902.pdf)
+- Build a simple german corpus by crawling websites
+- Corpus not available online
+
+[Coster et al (2011) - Simple English Wikipedia: A New Text Simplification Task]
+- As title says it built a corpus from the simple english wikipedia
 
 ## Not directly related
 [Paper on stemming german words](https://refubium.fu-berlin.de/bitstream/handle/fub188/18405/tr-b-99-16.pdf)
