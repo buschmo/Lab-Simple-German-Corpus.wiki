@@ -11,6 +11,8 @@
 
 [Battisti et al. (2020) - A Corpus for Automatic Readability Assessment and Text Simplification of German](https://aclanthology.org/2020.lrec-1.404.pdf)
 - Extends Klaper et al (2013) dataset
+- Meta data ideas
+- 
 
 [Säuberli et al (2020) - Benchmarking Data-driven Automatic Text Simplification for German](https://aclanthology.org/2020.readi-1.7.pdf)
 - Content tbd
