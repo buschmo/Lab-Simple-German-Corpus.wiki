@@ -12,10 +12,17 @@
 [Battisti et al. (2020) - A Corpus for Automatic Readability Assessment and Text Simplification of German](https://aclanthology.org/2020.lrec-1.404.pdf)
 - Extends Klaper et al (2013) dataset
 - Meta data ideas
-- 
+- Possibility for automated linguistic annotations
+- may provide script to download the dataset
 
 [Säuberli et al (2020) - Benchmarking Data-driven Automatic Text Simplification for German](https://aclanthology.org/2020.readi-1.7.pdf)
-- Content tbd
+- trains autoencoders on simple german corpi
+- same allignment methods as Battisti et al (2020)
+- ideas for automated text simplification
+- Introduction of the Austria Press Agency (APA) corpus
+- Metrics
+  - BLEU
+  - SARI
 
 [Klaper et al (2013) - Building a GermanSimple German Parallel Corpus for Automatic Text Simplification](https://aclanthology.org/W13-2902.pdf)
 - Build a simple german corpus by crawling websites
