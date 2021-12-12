@@ -28,7 +28,7 @@
 - Build a simple german corpus by crawling websites
 - Corpus not available online
 
-[Coster et al (2011) - Simple English Wikipedia: A New Text Simplification Task]
+[Coster et al (2011) - Simple English Wikipedia: A New Text Simplification Task](https://www.researchgate.net/publication/220874254_Simple_English_Wikipedia_A_New_Text_Simplification_Task)
 - As title says it built a corpus from the simple english wikipedia
 
 ## Not directly related
