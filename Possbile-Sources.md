@@ -2,6 +2,7 @@ Since the amount of webpages offering simple german for crawling is limited, fur
 
 # Contacting for dataset
 - [Rios et al](https://www.zora.uzh.ch/id/eprint/209007/) uses a dataset from [capito](https://www.capito.eu/) but does not offer any insight how it was obtained
+- Battisti's enhanced data set based on Klaper
 
 # Out of the box thinking
 ## Ideas
