@@ -7,6 +7,7 @@ Since the amount of webpages offering simple german for crawling is limited, fur
 # Out of the box thinking
 ## Ideas
 - Translate existing english corpora
+  - [Simple Wikipedia](https://cs.pomona.edu/~dkauchak/simplification/)
 - Use existing transforming tools for english simplification and translate the results. This can be used both ways:
   - translation from german to english, simplifying, translate back to german
   - using english texts, simplifying, translate to german
