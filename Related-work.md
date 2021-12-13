@@ -32,5 +32,10 @@
 - As title says it built a corpus from the simple english wikipedia
 - Referenced by many
 
+[Alva-Manchego et al (2019) - EASSE Easier Automatic Sentence Simplification Evaluation](https://aclanthology.org/D19-3009.pdf)
+- provides Python package for evaluation
+- [author's github](https://github.com/feralvam/easse)
+
+
 ## Not directly related
 [Paper on stemming german words](https://refubium.fu-berlin.de/bitstream/handle/fub188/18405/tr-b-99-16.pdf)
