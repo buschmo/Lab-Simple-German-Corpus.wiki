@@ -20,3 +20,4 @@ Since the amount of webpages offering simple german for crawling is limited, fur
     - [Simple English Wikipedia](https://simple.wikipedia.org/wiki/Main_Page)
 - Possible source for papers
     - [Dr. Sarah Ebling researchs this topic](https://www.cl.uzh.ch/de/people/team/compling/ebling.html)
+- [WELT Article about translating "Beamtendeutsch" (bureaucratic's german) to german for mortals](https://www.welt.de/wirtschaft/gruenderszene/article235509374/ABC-Doc-App-verwandelt-Beamten-Deutsch-in-verstaendliche-Sprache.html)
