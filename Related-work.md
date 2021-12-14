@@ -36,6 +36,8 @@
 - provides Python package for evaluation
 - [author's github](https://github.com/feralvam/easse)
 
+[Pillutla et al (2021) - MAUVE Measuring the Gap Between Neural Text and Human Text using Divergence Frontiers](https://openreview.net/pdf?id=Tqx7nJp7PR)
+
 
 ## Not directly related
 [Paper on stemming german words](https://refubium.fu-berlin.de/bitstream/handle/fub188/18405/tr-b-99-16.pdf)
