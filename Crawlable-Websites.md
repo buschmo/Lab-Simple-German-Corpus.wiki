@@ -9,6 +9,7 @@
   - https://www.deutsche-rentenversicherung.de/DRV/LS/Home/leichtesprache_node.html
   - https://taz.de/Leichte-Sprache/
   - https://www.blutspenden.de/leichte-sprache/
+  - [Sozialpolitik, auch unter Parallel zu finden](https://www.sozialpolitik.com/materialarchiv)
 
 - Einfach Sprache
   - https://www.sr.de/sr/home/nachrichten/nachrichten_einfach/index.html
