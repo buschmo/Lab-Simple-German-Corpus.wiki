@@ -9,13 +9,13 @@
   - SARI
   - _"Lastly, automatic evaluation with metrics such as rougeL, BLEU, and SARI do not provide sufficient insights. To get more accurate feedback and better understand issues specific to simplification, we plan to conduct an evaluation with professional translators."_
 
-[Battisti et al. (2020) - A Corpus for Automatic Readability Assessment and Text Simplification of German](https://aclanthology.org/2020.lrec-1.404.pdf)
+[Battisti et al. (2020) - A Corpus for Automatic Readability Assessment and Text Simplification of German](https://www.zora.uzh.ch/id/eprint/192839/)
 - Extends Klaper et al (2013) dataset
 - Meta data ideas
 - Possibility for automated linguistic annotations
 - may provide script to download the dataset
 
-[Säuberli et al (2020) - Benchmarking Data-driven Automatic Text Simplification for German](https://aclanthology.org/2020.readi-1.7.pdf)
+[Säuberli et al (2020) - Benchmarking Data-driven Automatic Text Simplification for German](https://www.zora.uzh.ch/id/eprint/188569/)
 - trains autoencoders on simple german corpi
 - same allignment methods as Battisti et al (2020)
 - ideas for automated text simplification
