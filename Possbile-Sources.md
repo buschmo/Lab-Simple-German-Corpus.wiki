@@ -1,10 +1,5 @@
 Since the amount of webpages offering simple german for crawling is limited, further potential resources have to be evaluated.
 
-# Contacting for dataset
-- [Rios et al](https://www.zora.uzh.ch/id/eprint/209007/) uses a dataset from [capito](https://www.capito.eu/) but does not offer any insight how it was obtained. Also a dataset based on 20min.ch
-- Battisti's enhanced data set based on Klaper
-- Säuberli's APA corpus
-
 # Out of the box thinking
 ## Ideas
 - Translate existing english corpora
