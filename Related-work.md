@@ -1,3 +1,6 @@
+[Research groups on Language Technology for Accessibility](https://www.cl.uzh.ch/en/texttechnologies/research/accessibility.html)
+- most of the related papers we found so far stem from this group
+
 [Rios et al (2021) - A New Dataset and Efficient Baselines for Document-level Text Simplification in German](https://www.zora.uzh.ch/id/eprint/209007/)
 - Presents three datasets
   - self-collected from 20min.ch
