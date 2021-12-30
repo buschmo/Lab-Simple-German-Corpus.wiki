@@ -18,7 +18,7 @@
 ## Parallel
 - Leichte Sprache:
   - https://www.mdr.de/nachrichten-leicht/index.html (am Ende findet sich der Link zum Artikel in Alltags-Sprache)
-  - https://www.lebenshilfe-main-taunus.de/wohnen-und-arbeit-m-20/ (oben rechts Schalter zwischen Sprachen)
+  - https://www.lebenshilfe-main-taunus.de/ (oben rechts Schalter zwischen Sprachen)
   - https://www.behindertenbeauftragter.de/DE/LS/startseite/startseite-node.html (Wechsel zur Alltags-Sprache in der Infobox)
   - https://www.einfach-teilhaben.de/DE/AS/Home/alltagssprache_node.html (Wechsel zur Alltags-Sprache im Reiter oberhalb des Textes)
   - https://www.sozialpolitik.com/ (durch Button oben wechseln)
