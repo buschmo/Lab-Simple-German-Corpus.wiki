@@ -17,6 +17,7 @@
 - Meta data ideas
 - Possibility for automated linguistic annotations
 - may provide script to download the dataset
+- States allignment methods
 
 [Säuberli et al (2020) - Benchmarking Data-driven Automatic Text Simplification for German](https://www.zora.uzh.ch/id/eprint/188569/)
 - trains autoencoders on simple german corpi
