@@ -42,6 +42,35 @@
 
 [Pillutla et al (2021) - MAUVE Measuring the Gap Between Neural Text and Human Text using Divergence Frontiers](https://openreview.net/pdf?id=Tqx7nJp7PR)
 
+## Sentence Alignment Algorithms
+
+[Sultan et al (2014) - Back to Basics for Monolingual Alignment: Exploiting Word Similarity and Contextual Evidence](https://www.mitpressjournals.org/doi/pdf/10.1162/tacl_a_00178)
+- Uses different levels of alignment
+- For word similarity: Paraphrase Database is used (http://paraphrase.org/#/download), which also exists for German.
+- Uses dependency-based and contextual mapping, which (quite heavily) use English Grammar as mapping rules. This would not apply to German.
+- When dropping categories to align by, results are still really good
+
+[Huang et al (2014) - A Keyword-based Monolingual Sentence Aligner in Text Simplification](https://aclanthology.org/Y14-1062.pdf)
+- Use word keyness (importance of a word in a sentence/article)
+  - Use TF*IDF (quite easy to compute) and PageRank (Not as easy, but possible to implement)
+- seems generally quite complicated on first glance
+
+[Barzilay and Elhadad (2003) - Sentence Alignment for Monolingual Comparable Corpora](https://aclanthology.org/W03-1004/)
+- Algorithm used in Klaper et al, didn't work well
+- Cluster sentences and learn mappings between clusters
+
+[Nelken and Shieber (2006) - Towards Robust Context-Sensitive Sentence Alignment for Monolingual Corpora](https://aclanthology.org/E06-1021.pdf)
+- Also use TF*IDF and dynamic programming approach
+- Take into account global alignment
+  - "Nevertheless, we expect sentence ordering can provide important clues for monolingual alignment, bearing in mind two main differences from the bilingual case. First, as can be expected by the ADM value, there are many gaps in the alignment. Second, there can be large segments that diverge from the linear order predicted by a global alignment" (165)
+
+[Kajiwara and Komachi (2016) - Building a Monolingual Parallel Corpus for Text Simplification Using Sentence Similarity Based on Alignment between Word Embeddings](https://aclanthology.org/C16-1109.pdf)
+- Propose 4 different alignment methods based on word embeddings
+  - Average alignment (Average similarities (cosine) between all pairs of words)
+  - Maximum alignment (Maximal similarities to a word of the other sentence)
+  - Hungarian alignment (Bipartite graph from sentences, find maximum one-to-one matching - can be solved with Hungarian algorithm)
+  - Word mover's distance (Euclidean distance in word embeddings, details in Kusner et al., 2015)
+
 
 ## Not directly related
-[Paper on stemming german words](https://refubium.fu-berlin.de/bitstream/handle/fub188/18405/tr-b-99-16.pdf)
+[Paper on stemming German words](https://refubium.fu-berlin.de/bitstream/handle/fub188/18405/tr-b-99-16.pdf)
