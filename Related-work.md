@@ -17,9 +17,7 @@
 - Meta data ideas
 - Possibility for automated linguistic annotations
 - may provide script to download the dataset
-- States allignment methods
-  - CATS (they choose this one by testing)
-  - MASSAlign
+- States alignment methods
 
 [Säuberli et al (2020) - Benchmarking Data-driven Automatic Text Simplification for German](https://www.zora.uzh.ch/id/eprint/188569/)
 - trains autoencoders on simple german corpi
@@ -79,6 +77,17 @@
 - Unsupervised, can be customized by changing the similarity measure (word embeddings?)
 - Apparently, only 1-1 matchings between sentences possible
 
+[Štajner et al (2018) - CATS: A Tool for Customized Alignment of Text Simplification Corpora](https://aclanthology.org/L18-1615)
+- tested on Spanish and English (positive point as most are designed solely for English)
+- allow for three different similarity measures for sentences:
+  - Character n-gram with log TF*IDF weighting (completely language independent)
+  - continuous skip-gram model (Mikolov et al., 2013), needs word embeddings
+  - Continuous Word Alignment-based Similarity Analysis (CWASA) model (Franco-Salvador et al., 2016), also needs word embeddings, apparently more appropriate for longer texts
+
+
+Honorable mentions:
+- Hwang et al, Greedy Structural WikNet (GSWN) (needs English Wiktionary, therefore not language independent)
+- Bott and Saggion, HMM-based algorithm (assumes that every simple sentence has a corresponding complex sentence, and that order of information is preserved)
 
 ## Not directly related
 [Paper on stemming German words](https://refubium.fu-berlin.de/bitstream/handle/fub188/18405/tr-b-99-16.pdf)
