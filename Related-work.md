@@ -71,6 +71,12 @@
   - Hungarian alignment (Bipartite graph from sentences, find maximum one-to-one matching - can be solved with Hungarian algorithm)
   - Word mover's distance (Euclidean distance in word embeddings, details in Kusner et al., 2015)
 
+[Paetzold et al (2017) - MASSAlign: Alignment and Annotation of Comparable Documents](http://aclanthology.lst.uni-saarland.de/I17-3001.pdf)
+- Python 2 library for sentence alignment
+- Use TF*IDF score and vicinity-driven approach, i.e., uses hierarchical information.
+- Unsupervised, can be customized by changing the similarity measure (word embeddings?)
+- Apparently, only 1-1 matchings between sentences possible
+
 
 ## Not directly related
 [Paper on stemming German words](https://refubium.fu-berlin.de/bitstream/handle/fub188/18405/tr-b-99-16.pdf)
