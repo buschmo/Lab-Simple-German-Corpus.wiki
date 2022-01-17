@@ -84,6 +84,12 @@
   - continuous skip-gram model (Mikolov et al., 2013), needs word embeddings
   - Continuous Word Alignment-based Similarity Analysis (CWASA) model (Franco-Salvador et al., 2016), also needs word embeddings, apparently more appropriate for longer texts
 
+[Jiang et al (2020) - Neural CRF Model for Sentence Alignment in Text Simplification](https://arxiv.org/pdf/2005.02324)
+- use Conditional Random Field (CRF) to align sentences.
+- use BERT to measure similarity between sentences; from first sight, it looks as if this method is also applicable for other similarity measures
+- uses hierarchical information, allows for 1-to-n matchings
+- use quite a lot of Transformer and CNN architectures that might require a lot of training
+
 
 Honorable mentions:
 - Hwang et al, Greedy Structural WikNet (GSWN) (needs English Wiktionary, therefore not language independent)
