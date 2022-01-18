@@ -20,8 +20,8 @@
 - States alignment methods
 
 [Säuberli et al (2020) - Benchmarking Data-driven Automatic Text Simplification for German](https://www.zora.uzh.ch/id/eprint/188569/)
-- trains autoencoders on simple german corpi
-- same allignment methods as Battisti et al (2020)
+- trains autoencoders on simple German corpi
+- same alignment methods as Battisti et al (2020)
 - ideas for automated text simplification
 - Introduction of the Austria Press Agency (APA) corpus
 - Metrics
@@ -29,11 +29,11 @@
   - SARI
 
 [Klaper et al (2013) - Building a GermanSimple German Parallel Corpus for Automatic Text Simplification](https://aclanthology.org/W13-2902.pdf)
-- Build a simple german corpus by crawling websites
+- Build a simple German corpus by crawling websites
 - Corpus not available online
 
 [Coster et al (2011) - Simple English Wikipedia: A New Text Simplification Task](https://www.researchgate.net/publication/220874254_Simple_English_Wikipedia_A_New_Text_Simplification_Task)
-- As title says it built a corpus from the simple english wikipedia
+- As title says it built a corpus from the simple English Wikipedia
 - Referenced by many
 
 [Alva-Manchego et al (2019) - EASSE Easier Automatic Sentence Simplification Evaluation](https://aclanthology.org/D19-3009.pdf)
