@@ -28,7 +28,7 @@
   - BLEU
   - SARI
 
-[Klaper et al (2013) - Building a GermanSimple German Parallel Corpus for Automatic Text Simplification](https://aclanthology.org/W13-2902.pdf)
+[Klaper et al (2013) - Building a GermanSimple German Parallel Corpus for Automatic Text Simplification](https://aclanthology.org/W13-2902/)
 - Build a simple German corpus by crawling websites
 - Corpus not available online
 
